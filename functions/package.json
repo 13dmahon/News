@@ -1,0 +1,15 @@
+{
+  "name": "bess-tracker-functions",
+  "type": "module",
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.5",
+    "firebase-admin": "^13.5.0",
+    "firebase-functions": "^6.5.0",
+    "openai": "^4.52.0",
+    "rss-parser": "^3.13.0"
+  }
+}

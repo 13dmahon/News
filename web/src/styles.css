@@ -1,0 +1,77 @@
+:root{
+  --bg:#0B1220;        /* page background */
+  --card:#0F172A;      /* cards */
+  --card-2:#111827;    /* alt surface */
+  --text:#E5E7EB;      /* main text */
+  --muted:#9CA3AF;     /* muted text */
+  --border:rgba(255,255,255,0.06);
+  --brand:#22C55E;     /* emerald */
+  --brand-fg:#052E1B;
+  --accent:#60A5FA;    /* blue */
+}
+
+html,body,#root{height:100%}
+body{background:var(--bg); color:var(--text); font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";}
+
+.container{
+  @apply mx-auto max-w-7xl px-6;
+}
+
+/* cards */
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:1px solid var(--border);
+  border-radius:1.25rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  @apply p-6;
+}
+
+/* section headings */
+.h2{ @apply text-xl font-semibold text-white/90 tracking-tight; }
+
+/* metric tiles */
+.tile{
+  border-radius:1.25rem;
+  background: radial-gradient(120% 140% at 0% 0%, rgba(34,197,94,0.15) 0%, rgba(255,255,255,0.04) 38%, rgba(255,255,255,0.02) 100%), var(--card-2);
+  border:1px solid var(--border);
+  @apply p-6 shadow-lg;
+}
+.tile .k{ @apply text-4xl md:text-5xl font-semibold tracking-tight; font-variant-numeric: tabular-nums; }
+.tile .t{ @apply text-sm text-white/60; }
+
+/* inputs */
+.input{
+  @apply w-full rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder:text-white/40 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-500/40;
+}
+
+/* buttons */
+.btn{
+  @apply inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition;
+}
+.btn-primary{
+  background:linear-gradient(180deg, #22C55E, #16A34A);
+  color:#04150B;
+  @apply hover:brightness-110 active:brightness-95;
+}
+.btn-ghost{
+  @apply bg-white/5 text-white hover:bg-white/10 border border-white/10;
+}
+.btn-danger{
+  @apply bg-red-600 text-white hover:bg-red-500;
+}
+
+/* badges */
+.badge{
+  @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-medium;
+  background: #0b2b1a; color:#6ee7b7; border:1px solid rgba(110,231,183,.25);
+}
+
+.table{
+  @apply w-full text-left text-sm;
+}
+.table thead th{
+  @apply sticky top-0 z-10 bg-[color:var(--card)]/80 backdrop-blur border-b border-white/10 py-3 px-3 text-white/70;
+}
+.table tbody td{
+  @apply py-3 px-3 border-b border-white/5 align-top;
+}
